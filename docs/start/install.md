@@ -7,12 +7,26 @@ title: Установка
 ## Что понадобится
 
 - Компьютер или сервер с **Linux x86-64**. Дополнительные библиотеки ставить не нужно.
-- Архив сервера `gtasa-online-server-linux-x86_64.tar.gz`.
+- Архив сервера `gtasa-online-server-linux-x86_64.tar.gz` — скачивается ниже.
 - Установленная **Grand Theft Auto: San Andreas** — из неё берутся несколько файлов данных.
 
-:::info Где взять архив
-Публичных загрузок пока нет: сборку сервера выдаёт команда проекта.
-:::
+## Скачивание
+
+Сборки сервера публикуются на странице
+[релизов](https://github.com/sawich/gtasa-online-docs/releases). Текущая версия —
+**0.1.0 (предварительная)**:
+
+```bash
+curl -LO https://github.com/sawich/gtasa-online-docs/releases/download/v0.1.0/gtasa-online-server-linux-x86_64.tar.gz
+```
+
+Рядом с архивом лежит файл `.sha256` с контрольной суммой — по нему можно проверить, что
+архив скачался без повреждений:
+
+```bash
+curl -LO https://github.com/sawich/gtasa-online-docs/releases/download/v0.1.0/gtasa-online-server-linux-x86_64.tar.gz.sha256
+sha256sum -c gtasa-online-server-linux-x86_64.tar.gz.sha256
+```
 
 ## Распаковка
 
