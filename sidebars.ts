@@ -5,15 +5,29 @@ const sidebars: SidebarsConfig = {
     'intro',
     {
       type: 'category',
-      label: 'Сервер',
+      label: 'Начало работы',
       collapsed: false,
-      items: ['server/quick-start', 'server/configuration', 'server/deployment'],
+      items: ['start/install', 'start/first-run', 'start/first-script'],
     },
     {
       type: 'category',
-      label: 'Скрипты',
+      label: 'Сервер',
       collapsed: false,
-      items: ['scripting/overview', 'scripting/events', 'scripting/api', 'scripting/examples'],
+      items: ['server/running', 'server/configuration', 'server/hosting'],
+    },
+    {
+      type: 'category',
+      label: 'Скриптовый SDK',
+      collapsed: false,
+      items: [
+        'sdk/overview',
+        'sdk/language',
+        'sdk/events',
+        'sdk/api',
+        'sdk/examples',
+        'sdk/editor',
+        'sdk/troubleshooting',
+      ],
     },
   ],
 };

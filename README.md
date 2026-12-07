@@ -1,7 +1,7 @@
-# GTASA: Online — документация для разработчиков
+# GTASA: Online — документация
 
-Публичная документация проекта GTASA: Online: развёртывание сервера и серверные скрипты на
-AngelScript. Сайт: https://sawich.github.io/gtasa-online-docs/
+Публичная документация проекта GTASA: Online для тех, кто запускает сервер и пишет для
+него скрипты на AngelScript. Сайт: https://sawich.github.io/gtasa-online-docs/
 
 Собрана на [Docusaurus](https://docusaurus.io/). Страницы лежат в `docs/`.
 

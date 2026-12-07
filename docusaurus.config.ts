@@ -4,7 +4,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'GTASA: Online',
-  tagline: 'Документация для разработчиков серверов',
+  tagline: 'Запуск сервера и скриптовый SDK',
   favicon: 'img/favicon.svg',
 
   future: {
