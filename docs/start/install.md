@@ -14,17 +14,17 @@ title: Установка
 
 Сборки сервера публикуются на странице
 [релизов](https://github.com/sawich/gtasa-online-docs/releases). Текущая версия —
-**0.1.0 (предварительная)**:
+**0.2.0 (предварительная)**:
 
 ```bash
-curl -LO https://github.com/sawich/gtasa-online-docs/releases/download/v0.1.0/gtasa-online-server-linux-x86_64.tar.gz
+curl -LO https://github.com/sawich/gtasa-online-docs/releases/download/v0.2.0/gtasa-online-server-linux-x86_64.tar.gz
 ```
 
 Рядом с архивом лежит файл `.sha256` с контрольной суммой — по нему можно проверить, что
 архив скачался без повреждений:
 
 ```bash
-curl -LO https://github.com/sawich/gtasa-online-docs/releases/download/v0.1.0/gtasa-online-server-linux-x86_64.tar.gz.sha256
+curl -LO https://github.com/sawich/gtasa-online-docs/releases/download/v0.2.0/gtasa-online-server-linux-x86_64.tar.gz.sha256
 sha256sum -c gtasa-online-server-linux-x86_64.tar.gz.sha256
 ```
 
